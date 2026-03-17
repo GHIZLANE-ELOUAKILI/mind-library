@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "title": "L'Alchimiste",
+        "author": "Paulo Coelho",
+        "year": "1988",
+        "category": "fiction",
+        "status": "reading",
+        "emotion": "moved",
+        "description": "Un jeune berger andalou part à la recherche d'un trésor et découvre sa légende personnelle.",
+        "pdf_filename": "alchimiste.pdf",
+        "cover_url": "",
+        "comments": []
+    },
+    {
+        "id": 2,
+        "title": "Le Seigneur des Anneaux",
+        "author": "J.R.R. Tolkien",
+        "year": "1954",
+        "category": "fiction",
+        "status": "reading",
+        "emotion": "inspired",
+        "description": "Une épopée fantastique suivant un hobbit dans sa quête pour détruire un anneau maléfique.",
+        "pdf_filename": "seigneur-anneaux.pdf",
+        "cover_url": "",
+        "comments": []
+    },
+    {
+        "id": 3,
+        "title": "1984",
+        "author": "George Orwell",
+        "year": "1949",
+        "category": "fiction",
+        "status": "to-read",
+        "emotion": "disturbed",
+        "description": "Un roman dystopique sur un régime totalitaire cauchemardesque.",
+        "pdf_filename": "1984.pdf",
+        "cover_url": "",
+        "comments": []
+    }
+]
